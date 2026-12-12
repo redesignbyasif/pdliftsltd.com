@@ -16,6 +16,7 @@ python3 -m http.server 8000
 - `css/style.css` — brand styles, responsive layouts and visual system
 - `js/script.js` — accessible mobile navigation and current year
 - `assets/logo/` — custom scalable wordmark/symbol and extracted banner mark
+- `assets/images/` — original lift-engineering editorial photography for the hero and service story
 
 ## Brand direction
 
